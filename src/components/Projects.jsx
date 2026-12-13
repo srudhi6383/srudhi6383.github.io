@@ -47,7 +47,7 @@ const projectsData = [
     techStack: ["JavaScript", "React", "Redux"],
     image: "/images/gemGarden.png",
     github: "https://github.com/Saurav9284/Unite-6-Project-Gem-Garden",
-    live: "https://gemgarden.netlify.app/"
+    live: "https://saurav01gemgarden.netlify.app/"
   }
 ];
 
