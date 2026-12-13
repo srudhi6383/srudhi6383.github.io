@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { RESUME_URL, downloadResume } from "../utils/resume";
 
 const Navbar = () => {
   const [isSticky, setIsSticky] = useState(false);
@@ -30,7 +31,7 @@ const Navbar = () => {
   const handleResumeClick = (e) => {
     e.preventDefault();
     window.open("https://drive.google.com/file/d/19DXPBOm2ad8MBW82AiIWoLHTmETVnler/view?usp=drive_link", "_blank");
-    
+
     const link = document.createElement('a');
     link.href = '/images/SRUDHI_P_G_Resume.pdf';
     link.download = 'SRUDHI_P_G_Resume.pdf';
@@ -43,8 +44,9 @@ const Navbar = () => {
     <nav className={`navbar ${isSticky ? 'sticky' : ''}`} id="nav-menu">
       <div className="max-width">
         <div className="logo">
-          <a href="#home">
+          <a href="#home" className="brand-logo">
             <img src="/images/logo.png" alt="Srudhi Logo" />
+            <span>Srudhi<span className="brand-dot">.</span></span>
           </a>
         </div>
         <ul className={`menu ${isMenuOpen ? 'active' : ''}`}>
@@ -80,14 +82,17 @@ const Navbar = () => {
           </li>
           <li>
             <a
-              href="https://drive.google.com/file/d/19DXPBOm2ad8MBW82AiIWoLHTmETVnler/view?usp=drive_link"
+              href={RESUME_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="nav-link resume"
               id="resume-button-1"
-              onClick={handleResumeClick}
+              onClick={() => {
+                downloadResume();
+                setIsMenuOpen(false);
+              }}
             >
-              <button id="cv-btn">Download Resume</button>
+              <span id="cv-btn">Download Resume</span>
             </a>
           </li>
         </ul>

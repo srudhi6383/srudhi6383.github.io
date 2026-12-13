@@ -2,6 +2,22 @@ import React from 'react';
 
 const projectsData = [
   {
+    title: "JobFlow",
+    description: "A full-stack job application management platform that helps job seekers organize opportunities, track application progress, schedule interviews and analyze their job search journey.",
+    techStack: ["React.js", "Redux Toolkit", "RTK Query", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "JWT", "Vitest"],
+    image: "/images/jobflow.png",
+    github: "https://github.com/srudhi6383/jobflow-mern",
+    live: "https://jobflow-mern-rho.vercel.app/"
+  },
+  {
+    title: "LeadFlow AI CRM",
+    description: "Commercial enterprise B2B SaaS platform for sales pipeline, account intelligence, and revenue velocity.",
+    techStack: ["React", "Node.js", "MongoDB", "Tailwind"],
+    image: "/images/AI CRM.png",
+    github: "https://github.com/srudhi6383/leadflow-crm-",
+    live: "https://leadflow-crm-ecru.vercel.app/"
+  },
+  {
     title: "Bewakoof",
     description: "Bewakoof.com is an Indian e-commerce platform known for its trendy and quirky fashion, offering a wide range of casual clothing, accessories, and merchandise. With a playful and youthful style, it caters to individuals looking for unique and fun apparel choices.",
     techStack: ["HTML", "CSS", "JavaScript"],
@@ -27,19 +43,11 @@ const projectsData = [
   },
   {
     title: "Gem Garden",
-    description: "JExplore the exquisite world of Gem Garden, an online jewelry website where you can effortlessly purchase the jewelry of your choice from the comfort of your home. Visit now.",
+    description: "Explore the exquisite world of Gem Garden, an online jewelry website where you can effortlessly purchase the jewelry of your choice from the comfort of your home. Visit now.",
     techStack: ["JavaScript", "React", "Redux"],
     image: "/images/gemGarden.png",
     github: "https://github.com/Saurav9284/Unite-6-Project-Gem-Garden",
     live: "https://gemgarden.netlify.app/"
-  },
-  {
-    title: "LeadFlow AI CRM",
-    description: "Commercial enterprise B2B SaaS platform for sales pipeline, account intelligence, and revenue velocity.",
-    techStack: ["React", "Node.js", "MongoDB", "Tailwind"],
-    image: "/images/AI CRM.png",
-    github: "https://github.com/srudhi6383/leadflow-crm-",
-    live: "https://leadflow-crm-ecru.vercel.app/"
   }
 ];
 

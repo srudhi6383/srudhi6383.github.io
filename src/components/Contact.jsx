@@ -8,7 +8,7 @@ const Contact = () => {
         <div className="contact-card">
           <div className="contact-info">
             <h3 className="contact-subtitle">Reach out to me</h3>
-            
+
             <div className="contact-list">
               <a href="https://github.com/srudhi6383" target="_blank" rel="noopener noreferrer" className="contact-item">
                 <div className="contact-icon-box">
@@ -39,12 +39,13 @@ const Contact = () => {
               </a>
             </div>
           </div>
-          
+
           <div className="contact-illustration-card">
-            <img 
-              src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" 
-              alt="Contact Illustration" 
+            <img
+              src="/images/contact-illustration.png"
+              alt="Email and professional communication illustration"
               className="contact-illustration-img"
+              loading="lazy"
             />
           </div>
         </div>

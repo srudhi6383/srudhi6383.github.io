@@ -16,8 +16,8 @@ const skillCategories = [
   {
     title: "Backend",
     skills: [
-      { name: "Node.js", icon: "logos:nodejs" },
-      { name: "Express", icon: "skill-icons:expressjs-dark" },
+      { name: "Node.js", icon: "skill-icons:nodejs-dark" },
+      { name: "Express.js", icon: "skill-icons:expressjs-dark" },
       { name: "MongoDB", icon: "devicon:mongodb" }
     ]
   },
@@ -25,8 +25,9 @@ const skillCategories = [
     title: "Tools & Technologies",
     skills: [
       { name: "Git", icon: "logos:git-icon" },
+      { name: "GitHub", icon: "skill-icons:github-dark" },
       { name: "npm", icon: "logos:npm-icon" },
-      { name: "VS Code", icon: "vscode-icons:file-type-vscode" },
+      { name: "VS Code", icon: "logos:visual-studio-code" },
       { name: "Postman", icon: "devicon:postman" }
     ]
   }
@@ -37,7 +38,7 @@ const Skills = () => {
     <section className="skills1" id="skills">
       <div className="max-width">
         <h2 className="title">Technical skills</h2>
-        
+
         {skillCategories.map((category, idx) => (
           <div key={idx} className="skills-category">
             <h3 className="category-title">{category.title}</h3>
